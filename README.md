@@ -1,7 +1,5 @@
 # Light Sensing Bookmark
 
-Made by Kyjuany Cintron
-
 A bookmark that knows when you're reading. A light sensor in the tip of a 3D-printed leaf bookmark tells an ESP32 inside an apple-shaped case when the book is open, so it can time your reading sessions and keep track of your streak.
 
 [Full documentation](https://kyjuanyacf.github.io/creative_embedded_systems/module_4)
