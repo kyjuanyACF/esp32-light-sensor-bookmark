@@ -24,4 +24,4 @@ When the book is closed, the ESP32 deep-sleeps and only wakes every second to ch
 
 ## Wiring
 
-3V → photoresistor → GPIO 32 → 10kΩ resistor → GND
+3V → photoresistor → Pin 32 → 10kΩ resistor → GND
